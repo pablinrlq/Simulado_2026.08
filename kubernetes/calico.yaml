@@ -1,0 +1,18 @@
+nodeSelector:
+  skills/dedicated: addon
+installation:
+  kubernetesProvider: EKS
+  cni:
+    type: AmazonVPC
+  typhaDeployment:
+    spec:
+      template:
+        spec:
+          nodeSelector:
+            skills/dedicated: addon
+  calicoKubeControllersDeployment:
+    spec:
+      template:
+        spec:
+          nodeSelector:
+            skills/dedicated: addon

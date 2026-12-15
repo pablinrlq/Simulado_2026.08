@@ -1,0 +1,4 @@
+{"widgets":[
+{"type":"metric","x":0,"y":0,"width":12,"height":6,"properties":{"title":"STRESS REQ COUNT","region":"us-east-1","period":60,"stat":"Sum","view":"timeSeries","metrics":[["AWS/ApplicationELB","RequestCount","LoadBalancer","app/k8s-skills-stress-9a6f12a8b4/fe49dd825232981e"]]}},
+{"type":"metric","x":12,"y":0,"width":12,"height":6,"properties":{"title":"STRESS RES TIME","region":"us-east-1","period":60,"stat":"Average","view":"timeSeries","metrics":[["AWS/ApplicationELB","TargetResponseTime","LoadBalancer","app/k8s-skills-stress-9a6f12a8b4/fe49dd825232981e"]]}}
+]}

@@ -1,0 +1,8 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+*.tfvars
+# provided compiled binaries (6 MB each); copy them to 02_Arquivos_do_competidor/A/ before running scripts/deploy.sh
+02_Arquivos_do_competidor/A/match
+02_Arquivos_do_competidor/A/stress

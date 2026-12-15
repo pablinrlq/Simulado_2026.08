@@ -1,0 +1,22 @@
+apiVersion: operator.tigera.io/v1
+kind: Installation
+metadata:
+  name: default
+spec:
+  kubernetesProvider: EKS
+  cni:
+    type: AmazonVPC
+  controlPlaneNodeSelector:
+    skills/dedicated: addon
+  typhaDeployment:
+    spec:
+      template:
+        spec:
+          nodeSelector:
+            skills/dedicated: addon
+  calicoKubeControllersDeployment:
+    spec:
+      template:
+        spec:
+          nodeSelector:
+            skills/dedicated: addon

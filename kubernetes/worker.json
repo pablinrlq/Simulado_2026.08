@@ -1,0 +1,4 @@
+{"widgets":[
+{"type":"metric","x":0,"y":0,"width":12,"height":6,"properties":{"title":"WORKER CPU","region":"us-east-1","period":60,"stat":"Average","view":"timeSeries","metrics":[["AWS/EC2","CPUUtilization","AutoScalingGroupName","eks-skills-app-9ed13cee-ab8c-6f05-5018-69f59ff9b50f"]]}},
+{"type":"metric","x":12,"y":0,"width":12,"height":6,"properties":{"title":"WORKER NETWORK","region":"us-east-1","period":60,"stat":"Average","view":"timeSeries","metrics":[["AWS/EC2","NetworkOut","AutoScalingGroupName","eks-skills-app-9ed13cee-ab8c-6f05-5018-69f59ff9b50f"],["AWS/EC2","NetworkIn","AutoScalingGroupName","eks-skills-app-9ed13cee-ab8c-6f05-5018-69f59ff9b50f"]]}}
+]}

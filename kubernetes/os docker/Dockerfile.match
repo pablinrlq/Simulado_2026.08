@@ -1,0 +1,9 @@
+FROM debian:bookworm-slim
+RUN apt-get update && apt-get install -y curl && rm -rf /var/lib/apt/lists/*
+RUN useradd -m match
+WORKDIR /app
+COPY match /app/match
+RUN chown match:match /app/match && chmod +x /app/match
+USER match
+EXPOSE 8080
+CMD ["/app/match"]

@@ -1,0 +1,4 @@
+nodeSelector:
+  skills/dedicated: addon
+installation:
+  enabled: false

@@ -43,7 +43,7 @@ A10.2  Stress dashboard                        0.7    0
 ```
 
 Pontos perdidos: **A6.4** (stress deny rule), **A8.2** (addon placement), **A10.1/A10.2** (dashboards).
-Os arquivos de `terraform/` já corrigem esses pontos (add-ons fixados no node group `addon`, dashboards `worker`/`stress` e política de rede do `stress` com ingress + egress).
+O `terraform/` fixa coredns/metrics-server no node group `addon` (A8.2) e cria os dashboards `worker`/`stress` (A10.x). A6.4 (deny rule do stress) não foi diagnosticada; a causa provável está na NetworkPolicy do `stress` (existe um `.bak` só com ingress). Nada disso foi aplicado nem validado contra o corretor.
 
 ## Arquitetura
 
